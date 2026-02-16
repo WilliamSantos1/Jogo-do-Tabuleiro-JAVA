@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="770.0" prefWidth="1060.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="primeiroprjoeto.FXMLConfigControler">
+   <children>
+      <ImageView fitHeight="770.0" fitWidth="1106.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../tabuleiro/selecaoPersonagens.jpg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="148.0" layoutX="318.0" layoutY="84.0" opacity="0.3" smooth="false" stroke="BLACK" strokeType="INSIDE" width="424.0" />
+      <ComboBox fx:id="adicionarJogador" layoutX="324.0" layoutY="237.0" prefWidth="150.0" promptText="Adicionar Jogador" />
+      <Button fx:id="iniciar" disable="true" layoutX="586.0" layoutY="237.0" mnemonicParsing="false" onAction="#jogar" opacity="0.0" text="Iniciar" />
+      <ListView fx:id="listaJogadores" layoutX="324.0" layoutY="284.0" prefHeight="200.0" prefWidth="413.0" />
+      <Button fx:id="adicionar" layoutX="497.0" layoutY="237.0" mnemonicParsing="false" onAction="#addJogador" text="Adicionar" />
+      <Text layoutX="324.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Adicionar Jogadores">
+         <font>
+            <Font name="Book Antiqua" size="44.0" />
+         </font>
+      </Text>
+      <Text fx:id="textoQuatn" layoutX="324.0" layoutY="216.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Número deJogadores">
+         <font>
+            <Font name="Book Antiqua" size="29.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>
